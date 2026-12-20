@@ -1,6 +1,6 @@
 # Marcello Pichini
 
-> Personal site of Marcello Pichini, Associate Director at SIX Group in Zurich, working on digital assets, crypto indices, AI and financial data products. Contains a short profile, selected projects, a CV and a blog.
+> Personal site of Marcello Pichini, founder and maintainer of AI Science Tracker and creator of Let the AIs Talk. Contains a short profile, selected projects, a CV and a blog.
 
 ## Pages
 - [Home](https://marcello-pichini.github.io/): profile, projects, experience and contact
